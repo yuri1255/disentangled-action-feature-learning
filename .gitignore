@@ -1,0 +1,6 @@
+dataset/
+result/
+__pycache__/
+.claude/
+*.pth
+*.log
